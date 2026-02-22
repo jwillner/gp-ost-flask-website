@@ -294,8 +294,8 @@
         <span>Greenpeace</span><br>Regionalgruppe Ost
       </div>
       <ul class="nav-links">
-        <li><a href="index.html">Start</a></li>
-        <li><a href="donut.html">Donut-Projekt</a></li>
+        <li><a href="{{ url_for('index') }}">Start</a></li>
+        <li><a href="{{ url_for('donut') }}">Donut-Projekt</a></li>
         <li><a href="#">Kontakt</a></li>
       </ul>
     </nav>
@@ -326,7 +326,7 @@
       <div class="team-grid">
 
         <article class="member">
-          <img class="photo" src="static/images/01_simona_holzer.jpg" alt="Porträt Simona Holzer">
+          <img class="photo" src="{{ url_for('static', filename='images/01_simona_holzer.jpg') }}" alt="Porträt Simona Holzer">
           <div class="member-text">
             <div class="member-name">Simona Holzer</div>
             <div class="member-role">Organisation &amp; Aktionen</div>
@@ -335,7 +335,7 @@
         </article>
 
         <article class="member">
-          <img class="photo" src="static/images/02_annina_lang.png" alt="Porträt Annina Lang">
+          <img class="photo" src="{{ url_for('static', filename='images/02_annina_lang.png') }}" alt="Porträt Annina Lang">
           <div class="member-text">
             <div class="member-name">Annina Lang</div>
             <div class="member-role">Öffentlichkeitsarbeit</div>
@@ -344,7 +344,7 @@
         </article>
 
         <article class="member">
-          <img class="photo" src="static/images/03_joachim_willner.jpg" alt="Porträt Joachim Willner">
+          <img class="photo" src="{{ url_for('static', filename='images/03_joachim_willner.jpg') }}" alt="Porträt Joachim Willner">
           <div class="member-text">
             <div class="member-name">Joachim Willner</div>
             <div class="member-role">Technik &amp; Energie</div>
@@ -353,7 +353,7 @@
         </article>
 
         <article class="member">
-          <img class="photo" src="static/images/04_walter_niederhauser.jpg" alt="Porträt Walter Niederhauser">
+          <img class="photo" src="{{ url_for('static', filename='images/04_walter_niederhauser.jpg') }}" alt="Porträt Walter Niederhauser">
           <div class="member-text">
             <div class="member-name">Walter Niederhauser</div>
             <div class="member-role">Aktionen &amp; Natur</div>
@@ -362,7 +362,7 @@
         </article>
 
         <article class="member">
-          <img class="photo" src="static/images/05_mario_benz.jpg" alt="Porträt Mario Benz">
+          <img class="photo" src="{{ url_for('static', filename='images/05_mario_benz.jpg') }}" alt="Porträt Mario Benz">
           <div class="member-text">
             <div class="member-name">Mario Benz</div>
             <div class="member-role">Umwelttechnik</div>
@@ -371,7 +371,7 @@
         </article>
 
         <article class="member">
-          <img class="photo photo--sm" src="static/images/06_nina_fink.jpg" alt="Porträt Nina Fink">
+          <img class="photo photo--sm" src="{{ url_for('static', filename='images/06_nina_fink.jpg') }}" alt="Porträt Nina Fink">
           <div class="member-text">
             <div class="member-name">Nina Fink</div>
             <div class="member-role">Change Management</div>
@@ -393,7 +393,7 @@
             Das Modell der Donut-Ökonomie zeigt, wie Gemeinden soziale
             Gerechtigkeit und ökologische Verantwortung zusammenbringen können.
           </p>
-          <a href="donut.html" class="btn btn-outline-light">Zum Donut-Projekt →</a>
+          <a href="{{ url_for('donut') }}" class="btn btn-outline-light">Zum Donut-Projekt →</a>
         </div>
       </div>
     </section>

@@ -463,8 +463,8 @@
         <span>Greenpeace</span><br>Regionalgruppe Ost
       </div>
       <ul class="nav-links">
-        <li><a href="index.html">Start</a></li>
-        <li><a href="donut.html" class="active">Donut-Projekt</a></li>
+        <li><a href="{{ url_for('index') }}">Start</a></li>
+        <li><a href="{{ url_for('donut') }}" class="active">Donut-Projekt</a></li>
         <li><a href="#">Kontakt</a></li>
       </ul>
     </nav>
@@ -484,7 +484,7 @@
         </p>
       </div>
       <div class="donut-graphic">
-        <img src="static/images/donut-oekonomie.png" alt="Donut-Ökonomie Diagramm">
+        <img src="{{ url_for('static', filename='images/donut-oekonomie.png') }}" alt="Donut-Ökonomie Diagramm">
       </div>
     </section>
 
@@ -493,7 +493,7 @@
       <div class="ziele-label">Was wir wollen</div>
       <div class="ziele-grid">
 
-        <a class="ziel" href="planetare_grenzen.html">
+        <a class="ziel" href="{{ url_for('planetare_grenzen') }}">
           <div class="ziel-nr">01</div>
           <h3>Planetare Grenzen respektieren</h3>
           <p>
@@ -504,7 +504,7 @@
           </p>
         </a>
 
-        <a class="ziel" href="soziales_fundament.html">
+        <a class="ziel" href="{{ url_for('soziales_fundament') }}">
           <div class="ziel-nr">02</div>
           <h3>Soziales Fundament sicherstellen</h3>
           <p>
@@ -515,7 +515,7 @@
           </p>
         </a>
 
-        <a class="ziel" href="partizipativ_transformieren.html">
+        <a class="ziel" href="{{ url_for('partizipativ_transformieren') }}">
           <div class="ziel-nr">03</div>
           <h3>Partizipativ transformieren</h3>
           <p>
@@ -525,7 +525,7 @@
           </p>
         </a>
 
-        <a class="ziel" href="vorbilder_schaffen.html">
+        <a class="ziel" href="{{ url_for('vorbilder_schaffen') }}">
           <div class="ziel-nr">04</div>
           <h3>Vorbilder schaffen</h3>
           <p>
@@ -552,7 +552,7 @@
           Laufende Projekte, Aktionen und Planungen der Regionalgruppe Ost –
           transparent und nachvollziehbar.
         </p>
-        <a href="aktuell.html" class="btn-outline-light">Alle Projekte →</a>
+        <a href="{{ url_for('aktuell') }}" class="btn-outline-light">Alle Projekte →</a>
       </div>
       <div class="aktuell-teaser-arrow" aria-hidden="true">→</div>
     </div>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Soziales Fundament sicherstellen – Greenpeace Regionalgruppe Ost</title>
+  <title>Partizipativ transformieren – Greenpeace Regionalgruppe Ost</title>
   <style>
     :root {
       --bg:     #f5f5f3;
@@ -180,6 +180,7 @@
       font-weight: 700;
       margin-top: 16px;
       margin-bottom: 0;
+      max-width: 680px;
     }
 
     /* ── LEITGEDANKE ─────────────────────────────────── */
@@ -254,8 +255,8 @@
         <span>Greenpeace</span><br>Regionalgruppe Ost
       </div>
       <ul class="nav-links">
-        <li><a href="index.html">Start</a></li>
-        <li><a href="donut.html">Donut-Projekt</a></li>
+        <li><a href="{{ url_for('index') }}">Start</a></li>
+        <li><a href="{{ url_for('donut') }}">Donut-Projekt</a></li>
         <li><a href="#">Kontakt</a></li>
       </ul>
     </nav>
@@ -265,146 +266,99 @@
 
     <!-- PAGE HEADER -->
     <section class="page-header">
-      <div class="eyebrow">Donut-Projekt · Ziel 02</div>
-      <h1>Soziales Fundament<br>sicherstellen</h1>
+      <div class="eyebrow">Donut-Projekt · Ziel 03</div>
+      <h1>Partizipativ<br>transformieren</h1>
       <p class="page-header-sub">
-        Das soziale Fundament des Donuts ist die Grenze, unter die kein Mensch fallen darf.
-        Unsere Region stärkt soziale Sicherheit lokal – und übernimmt globale Mitverantwortung.
+        Transformation kann nicht verordnet werden. Sie muss gemeinsam gestaltet werden –
+        von Bürger:innen, Politiker:innen, Verwaltung, Wirtschaft und Zivilgesellschaft.
+        Nicht von oben, sondern miteinander.
       </p>
     </section>
 
     <!-- INHALT -->
     <div class="content">
 
-      <!-- Die Realität -->
+      <!-- Donut-Rat -->
       <div class="content-grid">
-        <div class="content-label">Die Realität</div>
+        <div class="content-label">Der Donut-Rat</div>
         <div class="content-body">
-          <p class="highlight">Globale Gerechtigkeit beginnt bei uns.</p>
+          <h2>Ein Gremium für gemeinsame Transformation</h2>
+          <p>Wir schlagen vor, in unserer Gemeinde einen Donut-Rat einzurichten – bestehend aus:</p>
           <ul>
-            <li>Rund 700 Millionen Menschen in extremer Armut</li>
-            <li>Über 2 Milliarden Menschen ohne sicheren Zugang zu Trinkwasser</li>
-            <li>Etwa 800 Millionen Menschen mit chronischem Hunger</li>
-            <li>Mehr als 250 Millionen Kinder ohne ausreichenden Zugang zu Bildung</li>
+            <li>Gewählten Vertreter:innen</li>
+            <li>Gelosten Bürger:innen</li>
+            <li>Fachleuten</li>
+            <li>Vertreter:innen von Wirtschaft und Zivilgesellschaft</li>
           </ul>
-          <p>Die Schweiz gehört zu den wohlhabendsten Volkswirtschaften der Welt. Unser Wohlstand ist Teil globaler Wirtschafts- und Lieferketten. Daraus entsteht Verantwortung.</p>
+          <h3>Aufgaben</h3>
+          <ul>
+            <li>Konkrete Ziele definieren</li>
+            <li>Prioritäten setzen</li>
+            <li>Massnahmenpakete entwickeln</li>
+            <li>Fortschritte messbar machen</li>
+          </ul>
         </div>
       </div>
 
-      <!-- Wohnen -->
+      <!-- Demokratische Erneuerung -->
       <div class="content-grid">
-        <div class="content-label">3.1 Wohnen</div>
+        <div class="content-label">Demokratie</div>
         <div class="content-body">
-          <h2>Bezahlbares Wohnen sichern</h2>
+          <h2>Demokratische Erneuerung statt Ideologie</h2>
+          <p>Es geht nicht um Ideologie – es geht um demokratische Mitbestimmung, faire Lastenverteilung und gemeinsame Verantwortung.</p>
+          <p>Eine stabile Gesellschaft braucht:</p>
           <ul>
-            <li>Ausbau gemeinnütziger Wohnbaugenossenschaften</li>
-            <li>Verpflichtende Sozialwohnungsquoten bei Neubauten</li>
-            <li>Aktive Bodenpolitik der Gemeinden</li>
-            <li>Begrenzung spekulativen Leerstands</li>
-          </ul>
-          <p class="statement">Wohnen ist kein Spekulationsobjekt, sondern ein Grundrecht.</p>
-        </div>
-      </div>
-
-      <!-- Bildung -->
-      <div class="content-grid">
-        <div class="content-label">3.2 Bildung</div>
-        <div class="content-body">
-          <h2>Bildung als Schlüssel zur Gerechtigkeit</h2>
-          <ul>
-            <li>Kostenlose Frühförderung</li>
-            <li>Sprachförderprogramme</li>
-            <li>Zugang zu digitaler Infrastruktur</li>
-            <li>Kooperationen mit Ausbildungsbetrieben</li>
-          </ul>
-          <p class="statement">Chancengleichheit beginnt im Kindergarten – nicht beim Studienabschluss.</p>
-        </div>
-      </div>
-
-      <!-- Gesundheit -->
-      <div class="content-grid">
-        <div class="content-label">3.3 Gesundheit</div>
-        <div class="content-body">
-          <h2>Gesundheitsversorgung für alle</h2>
-          <ul>
-            <li>Niederschwellige Gesundheitsangebote</li>
-            <li>Prävention statt Reparaturmedizin</li>
-            <li>Psychosoziale Beratungsangebote</li>
-            <li>Gemeindebasierte Gesundheitsprojekte</li>
-          </ul>
-          <p class="statement">Gesundheit darf keine Frage des Einkommens sein.</p>
-        </div>
-      </div>
-
-      <!-- Teilhabe -->
-      <div class="content-grid">
-        <div class="content-label">3.4 Teilhabe</div>
-        <div class="content-body">
-          <h2>Demokratische Teilhabe stärken</h2>
-          <ul>
-            <li>Bürger:innenräte</li>
+            <li>Breite Teilhabe</li>
+            <li>Soziale Ausgewogenheit</li>
             <li>Transparente Entscheidungsprozesse</li>
-            <li>Einbindung migrantischer Communities</li>
-            <li>Jugendparlamente</li>
           </ul>
-          <p class="statement">Demokratie muss erlebbar sein – nicht nur formell existieren.</p>
+          <p class="statement">Partizipation ist kein radikaler Gedanke. Sie ist ein demokratischer.</p>
         </div>
       </div>
 
-      <!-- Globale Verantwortung -->
+      <!-- Vermögenskonzentration -->
       <div class="content-grid">
-        <div class="content-label">4. Global</div>
+        <div class="content-label">Verantwortung</div>
         <div class="content-body">
-          <h2>Globale Verantwortung konkretisieren</h2>
-          <h3>Nachhaltige Finanzströme</h3>
+          <h2>Verantwortung der Starken</h2>
+          <p>Hohe Vermögenskonzentration kann politische Einflussnahme verstärken, gesellschaftliche Spannungen erhöhen und demokratische Prozesse verzerren.</p>
+          <p>Ein zukunftsfähiges Gemeinwesen basiert auf dem Prinzip: Wer stärker profitiert, trägt grössere Verantwortung. Das bedeutet:</p>
           <ul>
-            <li>Öffentliche Gelder nur nachhaltig investieren</li>
-            <li>Förderung von Impact-Investments</li>
-            <li>Beteiligung an Infrastrukturprojekten im globalen Süden</li>
-            <li>Transparente Pensionskassenanlagen</li>
+            <li>Faire Besteuerung</li>
+            <li>Transparente Finanzpolitik</li>
+            <li>Investitionen in öffentliche Güter</li>
           </ul>
-          <h3>Technologie- und Wissenstransfer</h3>
+          <p class="statement">Öffentliche Infrastruktur ist kein Kostenfaktor – sie ist die Grundlage wirtschaftlicher Stabilität.</p>
+        </div>
+      </div>
+
+      <!-- Kommunale Hebel -->
+      <div class="content-grid">
+        <div class="content-label">Kommunale Hebel</div>
+        <div class="content-body">
+          <h2>Was Gemeinden tun können</h2>
           <ul>
-            <li>Solar- und Energiekooperationen</li>
-            <li>Digitale Bildungsplattformen und Telemedizin</li>
-            <li>Städtepartnerschaften mit Klimafokus</li>
-          </ul>
-          <h3>Faire Handelsbeziehungen</h3>
-          <ul>
-            <li>Verbindliche Nachhaltigkeitskriterien bei öffentlicher Beschaffung</li>
-            <li>Fair-Trade-Standards und transparente Lieferketten</li>
+            <li>Transparenz über Einnahmen und Ausgaben schaffen</li>
+            <li>Sozial- und Umweltbudgets priorisieren</li>
+            <li>Bürgerhaushalte einführen</li>
+            <li>Partizipative Budgetprozesse ermöglichen</li>
+            <li>Nachhaltige Beschaffung verbindlich machen</li>
           </ul>
         </div>
       </div>
 
-      <!-- Diaspora -->
+      <!-- Ziel -->
       <div class="content-grid">
-        <div class="content-label">5. Diaspora</div>
+        <div class="content-label">Ziel</div>
         <div class="content-body">
-          <h2>Diaspora als Brücke</h2>
-          <p>In der Schweiz leben Menschen mit Wurzeln in allen Regionen der Welt. Statt Brain Drain braucht es Brain Circulation.</p>
+          <h2>Was unsere Gemeinde entwickelt</h2>
           <ul>
-            <li>Freiwillige Rückkehrprogramme mit Startkapital</li>
-            <li>Diaspora-Investitionsfonds</li>
-            <li>Mentoring-Programme</li>
-            <li>Digitale Kooperationsplattformen</li>
+            <li>Eine Donut-Strategie</li>
+            <li>Einen regelmässigen Bürgerdialog</li>
+            <li>Transparente Kennzahlen</li>
+            <li>Verbindliche Fortschrittsberichte</li>
           </ul>
-          <p class="statement">Ziel ist nicht Abwanderung, sondern Partnerschaft.</p>
-        </div>
-      </div>
-
-      <!-- Projektideen -->
-      <div class="content-grid">
-        <div class="content-label">6. Projektideen</div>
-        <div class="content-body">
-          <h2>Ideen für Gemeinden</h2>
-          <ul>
-            <li>1 % des Gemeindebudgets für internationale nachhaltige Partnerschaften</li>
-            <li>Donut-Partnerschaft mit einer Stadt im globalen Süden</li>
-            <li>Kommunaler Impact-Fonds</li>
-            <li>Fair-Trade-Gemeinde Plus</li>
-            <li>Soziale Mindeststandards bei allen öffentlichen Aufträgen</li>
-          </ul>
+          <p class="statement">Transformation ist kein Regierungsprojekt. Sie ist ein Gemeinschaftsprojekt.</p>
         </div>
       </div>
 
@@ -414,9 +368,9 @@
     <section class="leitgedanke">
       <div class="leitgedanke-inner">
         <div class="eyebrow">Leitgedanke</div>
-        <p>Eine gerechte Welt entsteht nicht zufällig. Sie entsteht durch politische Entscheidungen.</p>
-        <p>Das soziale Fundament des Donuts ist kein moralischer Luxus – es ist die Voraussetzung für Stabilität, Frieden und eine nachhaltige Zukunft.</p>
-        <p class="schluss">Unser Wohlstand verpflichtet.</p>
+        <p>Wirtschaft dient der Gesellschaft. Nicht umgekehrt.</p>
+        <p>Demokratie lebt von Beteiligung. Nicht von Delegation allein.</p>
+        <p class="schluss">Eine partizipative Transformation stärkt<br>Freiheit, Stabilität und Zusammenhalt.</p>
       </div>
     </section>
 
