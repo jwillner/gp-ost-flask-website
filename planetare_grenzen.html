@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Planetare Grenzen respektieren – Greenpeace Regionalgruppe Ost</title>
+  <style>
+    :root {
+      --bg:     #f5f5f3;
+      --ink:    #111;
+      --muted:  #555;
+      --green:  #00873d;
+      --line:   0.75px solid #111;
+      --max:    1200px;
+      --pad:    24px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Arial Rounded MT Bold", "Arial Rounded MT", Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* ── NAVIGATION ─────────────────────────────────── */
+
+    .nav-wrap { border-bottom: var(--line); }
+
+    nav {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 16px var(--pad);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav-logo {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      line-height: 1.3;
+    }
+
+    .nav-logo span { color: var(--green); }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 32px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+    }
+
+    .nav-links a:hover { color: var(--green); }
+
+    /* ── PAGE HEADER ─────────────────────────────────── */
+
+    .page-header {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 64px var(--pad) 72px;
+      border-bottom: var(--line);
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 2.5px;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .page-header h1 {
+      font-size: clamp(30px, 4.5vw, 58px);
+      line-height: 1.05;
+      letter-spacing: -0.5px;
+      margin-bottom: 16px;
+    }
+
+    .page-header-sub {
+      font-size: 17px;
+      line-height: 1.65;
+      color: var(--muted);
+      font-weight: normal;
+      max-width: 640px;
+    }
+
+    /* ── INHALT ──────────────────────────────────────── */
+
+    .content {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 72px var(--pad);
+    }
+
+    .content-grid {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 56px;
+      border-bottom: var(--line);
+      padding-bottom: 56px;
+      margin-bottom: 56px;
+    }
+
+    .content-grid:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .content-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--muted);
+      padding-top: 6px;
+    }
+
+    .content-body h2 {
+      font-size: 28px;
+      line-height: 1.12;
+      margin-bottom: 20px;
+    }
+
+    .content-body h3 {
+      font-size: 17px;
+      margin-bottom: 8px;
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+    }
+
+    .content-body p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--muted);
+      font-weight: normal;
+      margin-bottom: 16px;
+      max-width: 680px;
+    }
+
+    .content-body ul {
+      list-style: none;
+      margin-bottom: 16px;
+    }
+
+    .content-body ul li {
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--muted);
+      font-weight: normal;
+      padding: 6px 0;
+      border-bottom: var(--line);
+      max-width: 680px;
+    }
+
+    .content-body ul li::before {
+      content: "→ ";
+      color: var(--green);
+    }
+
+    .highlight {
+      font-size: clamp(22px, 3vw, 36px);
+      line-height: 1.15;
+      letter-spacing: -0.3px;
+      margin-bottom: 24px;
+    }
+
+    /* ── LEITGEDANKE ─────────────────────────────────── */
+
+    .leitgedanke {
+      background: var(--ink);
+      color: var(--bg);
+    }
+
+    .leitgedanke-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 72px var(--pad);
+    }
+
+    .leitgedanke-inner .eyebrow { color: #aaa; margin-bottom: 24px; }
+
+    .leitgedanke-inner p {
+      font-size: 17px;
+      line-height: 1.7;
+      color: #bbb;
+      font-weight: normal;
+      max-width: 640px;
+      margin-bottom: 12px;
+    }
+
+    .leitgedanke-inner .schluss {
+      font-size: clamp(22px, 3vw, 36px);
+      line-height: 1.15;
+      color: var(--bg);
+      margin-top: 32px;
+    }
+
+    /* ── FOOTER ─────────────────────────────────────── */
+
+    .footer-wrap { border-top: var(--line); }
+
+    footer {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 24px var(--pad);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: normal;
+    }
+
+    footer a:hover { color: var(--green); }
+
+    .footer-links { display: flex; gap: 24px; }
+
+    /* ── RESPONSIVE ─────────────────────────────────── */
+
+    @media (max-width: 760px) {
+      .content-grid { grid-template-columns: 1fr; gap: 12px; }
+    }
+
+    @media (max-width: 620px) {
+      .nav-links { display: none; }
+      footer { flex-direction: column; gap: 12px; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <div class="nav-wrap">
+    <nav>
+      <div class="nav-logo">
+        <span>Greenpeace</span><br>Regionalgruppe Ost
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Start</a></li>
+        <li><a href="donut.html">Donut-Projekt</a></li>
+        <li><a href="#">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main>
+
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+      <div class="eyebrow">Donut-Projekt · Ziel 01</div>
+      <h1>Planetare Grenzen<br>respektieren</h1>
+      <p class="page-header-sub">
+        Die planetaren Grenzen definieren die ökologischen Belastungsgrenzen unseres Planeten.
+        Ihr Überschreiten gefährdet Klima, Biodiversität, Böden, Wasser – und damit unsere Lebensgrundlagen.
+      </p>
+    </section>
+
+    <!-- INHALT -->
+    <div class="content">
+
+      <!-- Strategisches Ziel -->
+      <div class="content-grid">
+        <div class="content-label">Strategisches Ziel</div>
+        <div class="content-body">
+          <p class="highlight">Unsere Region wird bis 2040 weitgehend fossilfrei.</p>
+          <ul>
+            <li>Massive Reduktion von Öl, Gas und Kohle</li>
+            <li>Elektrifizierung von Mobilität und Wärme</li>
+            <li>Beschleunigter Ausbau erneuerbarer Energien</li>
+            <li>Stärkung regionaler und europäischer Netzinfrastruktur</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Mobilität -->
+      <div class="content-grid">
+        <div class="content-label">3.1 Mobilität</div>
+        <div class="content-body">
+          <h2>Mobilität transformieren</h2>
+          <h3>Ziel</h3>
+          <p>Reduktion fossiler Treibstoffe im Verkehr um mindestens 80 % bis 2040.</p>
+          <h3>Massnahmen</h3>
+          <ul>
+            <li>Beschleunigte Transformation von Verbrennern zu Elektrofahrzeugen</li>
+            <li>Ausbau flächendeckender Ladeinfrastruktur</li>
+            <li>Elektrifizierung von Bus-, Liefer- und Kommunalflotten</li>
+            <li>Förderung von Carsharing und Fahrgemeinschaften</li>
+            <li>On-Demand-Systeme (z. B. myBuxi)</li>
+            <li>Ausbau und Attraktivität des öffentlichen Verkehrs</li>
+            <li>Sichere Rad- und Fussinfrastruktur</li>
+          </ul>
+          <p>Internationale Beispiele – etwa der massive Ausbau von Solarenergie, E-Mobilität und E-Bus-Flotten in China – zeigen, dass schnelle Transformation technologisch möglich ist.</p>
+        </div>
+      </div>
+
+      <!-- Wärme -->
+      <div class="content-grid">
+        <div class="content-label">3.2 Wärme</div>
+        <div class="content-body">
+          <h2>Wärme fossilfrei machen</h2>
+          <h3>Ziel</h3>
+          <p>Vollständiger Ausstieg aus Öl- und Gasheizungen.</p>
+          <h3>Massnahmen</h3>
+          <ul>
+            <li>Flächendeckender Einsatz von Wärmepumpen</li>
+            <li>Ausbau von Nah- und Fernwärmenetzen</li>
+            <li>Solarthermie, Geothermie, Biogas, industrielle Abwärme</li>
+          </ul>
+          <p>Gebäude zählen zu den grössten fossilen Energieverbrauchern. Wärmepumpen ermöglichen deutliche Effizienzsteigerung und Emissionsreduktion.</p>
+        </div>
+      </div>
+
+      <!-- Erneuerbare -->
+      <div class="content-grid">
+        <div class="content-label">3.3 Energie</div>
+        <div class="content-body">
+          <h2>Erneuerbare Energien ausbauen</h2>
+          <h3>Ziel</h3>
+          <p>Regionale Stromproduktion deckt mehr als 100 % des Eigenbedarfs.</p>
+          <h3>Massnahmen</h3>
+          <ul>
+            <li>Photovoltaik auf Dächern, Fassaden und Infrastrukturen</li>
+            <li>Ausbau von Windkraft an geeigneten Standorten</li>
+            <li>Modernisierung bestehender Wasserkraft</li>
+            <li>Integration von Biogas- und Geothermieanlagen</li>
+            <li>Smart Grids, Speicherlösungen, dezentrale Energieversorgung</li>
+            <li>Energiegenossenschaften und Bürgerbeteiligung</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Demokratisierung -->
+      <div class="content-grid">
+        <div class="content-label">3.4 Demokratisierung</div>
+        <div class="content-body">
+          <h2>Energie demokratisieren</h2>
+          <h3>Ziel</h3>
+          <p>Bürger:innen werden aktive Produzent:innen und Mitgestalter:innen der Energiewende.</p>
+          <h3>Massnahmen</h3>
+          <ul>
+            <li>Förderung von Energiegenossenschaften</li>
+            <li>Mieterstrommodelle</li>
+            <li>Quartierspeicher</li>
+            <li>Lokale Investitionsplattformen</li>
+          </ul>
+          <p>Dezentrale Strukturen erhöhen Resilienz, Akzeptanz und Umsetzungsgeschwindigkeit.</p>
+        </div>
+      </div>
+
+      <!-- Lebensmittel -->
+      <div class="content-grid">
+        <div class="content-label">3.5 Lebensmittel</div>
+        <div class="content-body">
+          <h2>Lebensmittelwirtschaft transformieren</h2>
+          <h3>Ziel</h3>
+          <p>Nachhaltige, regionale und biodiversitätsfördernde Lebensmittelproduktion.</p>
+          <h3>Massnahmen</h3>
+          <ul>
+            <li>Förderung regionaler Wertschöpfungsketten</li>
+            <li>Reduktion von Lebensmittelverschwendung</li>
+            <li>Unterstützung regenerativer Landwirtschaft</li>
+            <li>Reduktion von Überdüngung</li>
+            <li>Nachhaltige Beschaffung in öffentlichen Einrichtungen</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- LEITGEDANKE -->
+    <section class="leitgedanke">
+      <div class="leitgedanke-inner">
+        <div class="eyebrow">Leitgedanke</div>
+        <p>Die Technologien existieren. Die wirtschaftlichen Argumente sind zunehmend eindeutig. Die gesellschaftliche Akzeptanz wächst.</p>
+        <p class="schluss">Was jetzt zählt, ist Tempo.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <div class="footer-wrap">
+    <footer>
+      <span>© 2025 Greenpeace Regionalgruppe Ost</span>
+      <nav class="footer-links">
+        <a href="#">Kontakt</a>
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+      </nav>
+    </footer>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Greenpeace Regionalgruppe Ost</title>
+  <style>
+    :root {
+      --bg:     #f5f5f3;
+      --ink:    #111;
+      --muted:  #555;
+      --green:  #00873d;
+      --line:   0.75px solid #111;
+      --max:    1200px;
+      --pad:    24px;
+      --img-h:  520px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Arial Rounded MT Bold", "Arial Rounded MT", Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* ── NAVIGATION ─────────────────────────────────── */
+
+    .nav-wrap { border-bottom: var(--line); }
+
+    nav {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 16px var(--pad);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav-logo {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      line-height: 1.3;
+    }
+
+    .nav-logo span { color: var(--green); }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 32px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+    }
+
+    .nav-links a:hover { color: var(--green); }
+
+    /* ── HERO ────────────────────────────────────────── */
+
+    .hero {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 64px var(--pad) 72px;
+      border-bottom: var(--line);
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 2.5px;
+      color: var(--muted);
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(25px, 3.85vw, 50px);
+      line-height: 1.04;
+      letter-spacing: -0.5px;
+      max-width: 760px;
+      margin: 0 auto 26px;
+      text-align: center;
+    }
+
+    .hero-sub {
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--muted);
+      max-width: 520px;
+      font-weight: normal;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    /* ── TEAM ────────────────────────────────────────── */
+
+    .team-section {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 64px var(--pad) 72px;
+      border-bottom: var(--line);
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 36px;
+    }
+
+    .section-header h2 {
+      font-size: 28px;
+    }
+
+    .section-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--muted);
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    .member {
+      border: 0.75px solid var(--ink);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .photo {
+      width: 100%;
+      height: auto;
+      display: block;
+      mix-blend-mode: multiply;
+      filter: grayscale(100%) contrast(1.05);
+    }
+
+    .member-text {
+      padding-top: 12px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      text-align: center;
+    }
+
+    .member-name {
+      font-size: 16px;
+      margin-bottom: 4px;
+    }
+
+    .member-role {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1.6px;
+      color: var(--muted);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .member-bio {
+      font-size: 12px;
+      line-height: 1.55;
+      color: var(--muted);
+      font-weight: normal;
+    }
+
+    .photo--sm {
+      width: 90%;
+      margin: 0 auto;
+    }
+
+    /* ── DONUT TEASER ────────────────────────────────── */
+
+    .donut-teaser {
+      background: var(--ink);
+      color: var(--bg);
+    }
+
+    .donut-teaser-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 72px var(--pad);
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 64px;
+      align-items: center;
+      text-align: center;
+    }
+
+    .donut-teaser .section-label { color: #aaa; margin-bottom: 16px; }
+
+    .donut-teaser h2 {
+      font-size: 36px;
+      line-height: 1.1;
+      margin-bottom: 20px;
+    }
+
+    .donut-teaser p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: #bbb;
+      font-weight: normal;
+      max-width: 580px;
+      margin: 0 auto 12px;
+    }
+
+    .donut-teaser strong { color: var(--bg); }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 30px;
+      font-size: 12px;
+      font-family: inherit;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s, border-color 0.15s;
+    }
+
+    .btn-outline-light {
+      border: 0.75px solid var(--bg);
+      color: var(--bg);
+      margin-top: 16px;
+    }
+
+    .btn-outline-light:hover {
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    .donut-teaser-arrow {
+      font-size: 96px;
+      line-height: 1;
+      opacity: 0.12;
+      user-select: none;
+      white-space: nowrap;
+    }
+
+    /* ── FOOTER ─────────────────────────────────────── */
+
+    .footer-wrap { border-top: var(--line); }
+
+    footer {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 24px var(--pad);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: normal;
+    }
+
+    footer a:hover { color: var(--green); }
+
+    .footer-links { display: flex; gap: 24px; }
+
+    /* ── RESPONSIVE ─────────────────────────────────── */
+
+    @media (max-width: 980px) {
+      .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 700px) {
+      .donut-teaser-inner { grid-template-columns: 1fr; }
+      .donut-teaser-inner img { display: none; }
+    }
+
+    @media (max-width: 620px) {
+      .nav-links { display: none; }
+      .team-grid { grid-template-columns: 1fr; }
+      footer { flex-direction: column; gap: 12px; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <div class="nav-wrap">
+    <nav>
+      <div class="nav-logo">
+        <span>Greenpeace</span><br>Regionalgruppe Ost
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Start</a></li>
+        <li><a href="donut.html">Donut-Projekt</a></li>
+        <li><a href="#">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="eyebrow">Greenpeace Regionalgruppe Ost</div>
+      <h1>Wir schulden es<br>kommenden Generationen<br>zu handeln.</h1>
+      <p class="hero-sub">
+        Weltweit erstarken autoritäre Strömungen, während die Klimakrise
+        längst Realität ist. Wir glauben: Veränderung ist möglich.
+        Solidarität ist möglich. Eine gerechte, friedliche und ökologisch
+        gesunde Welt ist möglich – gemeinsam können wir sie Wirklichkeit
+        werden lassen.
+      </p>
+    </section>
+
+    <!-- TEAM -->
+    <section class="team-section">
+      <div class="section-header">
+        <h2>Unser Team</h2>
+        <div class="section-label">Wer wir sind</div>
+      </div>
+
+      <div class="team-grid">
+
+        <article class="member">
+          <img class="photo" src="static/images/01_simona_holzer.jpg" alt="Porträt Simona Holzer">
+          <div class="member-text">
+            <div class="member-name">Simona Holzer</div>
+            <div class="member-role">Organisation &amp; Aktionen</div>
+            <p class="member-bio">Zuständig für die Koordination innerhalb von Greenpeace für unsere Regionalgruppe. Studium der Politischen Wissenschaft an der Universität Zürich, Masterabschluss in Umweltwissenschaften an der Universität Genf.</p>
+          </div>
+        </article>
+
+        <article class="member">
+          <img class="photo" src="static/images/02_annina_lang.png" alt="Porträt Annina Lang">
+          <div class="member-text">
+            <div class="member-name">Annina Lang</div>
+            <div class="member-role">Öffentlichkeitsarbeit</div>
+            <p class="member-bio">1986 in Winterthur geboren, aufgewachsen in der Schweiz. Ausbildung als Fachfrau Betreuung, Studium in Sozialer Arbeit. Erst seit kurzem für die Umwelt aktiv – aus dem einfachen Grund, weil nichts darauf hindeutet, dass alles gut wird.</p>
+          </div>
+        </article>
+
+        <article class="member">
+          <img class="photo" src="static/images/03_joachim_willner.jpg" alt="Porträt Joachim Willner">
+          <div class="member-text">
+            <div class="member-name">Joachim Willner</div>
+            <div class="member-role">Technik &amp; Energie</div>
+            <p class="member-bio">1958 in Norddeutschland geboren, seit vielen Jahren in der Schweiz zu Hause. Elektroingenieur. Mich motiviert die Frage, wie wir Technik, erneuerbare Energie und gesellschaftlichen Wandel sinnvoll verbinden können – für eine lebenswerte Zukunft für alle.</p>
+          </div>
+        </article>
+
+        <article class="member">
+          <img class="photo" src="static/images/04_walter_niederhauser.jpg" alt="Porträt Walter Niederhauser">
+          <div class="member-text">
+            <div class="member-name">Walter Niederhauser</div>
+            <div class="member-role">Aktionen &amp; Natur</div>
+            <p class="member-bio">Die menschengemachte Zerstörung unseres Planeten ist katastrophal – wir haben keinen Klimawandel, sondern eine Klimakatastrophe. Mir geht es darum, der Biodiversität und den Menschen eine Stimme zu geben.</p>
+          </div>
+        </article>
+
+        <article class="member">
+          <img class="photo" src="static/images/05_mario_benz.jpg" alt="Porträt Mario Benz">
+          <div class="member-text">
+            <div class="member-name">Mario Benz</div>
+            <div class="member-role">Umwelttechnik</div>
+            <p class="member-bio">Studiert Umwelttechnik und möchte später helfen, Schweizer Flüsse zu renaturieren.</p>
+          </div>
+        </article>
+
+        <article class="member">
+          <img class="photo photo--sm" src="static/images/06_nina_fink.jpg" alt="Porträt Nina Fink">
+          <div class="member-text">
+            <div class="member-name">Nina Fink</div>
+            <div class="member-role">Change Management</div>
+            <p class="member-bio">Arbeitet bei Greenpeace Schweiz in der Freiwilligenkoordination mit Fokus auf Bildung und Empowerment von Aktivist*innen. Sie dokumentierte u.&nbsp;a. Protestaktionen wie das WEF 2025 und ihre Fotos erscheinen in internationalen Greenpeace-Publikationen.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- DONUT TEASER -->
+    <section class="donut-teaser">
+      <div class="donut-teaser-inner">
+        <div>
+          <div class="section-label">Unser Themenschwerpunkt</div>
+          <h2>Das Donut-Projekt</h2>
+          <p>
+            Gut leben, ohne den Planeten zu überfordern – das ist möglich.
+            Das Modell der Donut-Ökonomie zeigt, wie Gemeinden soziale
+            Gerechtigkeit und ökologische Verantwortung zusammenbringen können.
+          </p>
+          <a href="donut.html" class="btn btn-outline-light">Zum Donut-Projekt →</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <div class="footer-wrap">
+    <footer>
+      <span>© 2025 Greenpeace Regionalgruppe Ost</span>
+      <nav class="footer-links">
+        <a href="#">Kontakt</a>
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+      </nav>
+    </footer>
+  </div>
+
+</body>
+</html>

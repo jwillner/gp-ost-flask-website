@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vorbilder schaffen – Greenpeace Regionalgruppe Ost</title>
+  <style>
+    :root {
+      --bg:     #f5f5f3;
+      --ink:    #111;
+      --muted:  #555;
+      --green:  #00873d;
+      --line:   0.75px solid #111;
+      --max:    1200px;
+      --pad:    24px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Arial Rounded MT Bold", "Arial Rounded MT", Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .nav-wrap { border-bottom: var(--line); }
+
+    nav {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 16px var(--pad);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav-logo {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      line-height: 1.3;
+    }
+
+    .nav-logo span { color: var(--green); }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 32px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+    }
+
+    .nav-links a:hover { color: var(--green); }
+
+    .page-header {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 64px var(--pad) 72px;
+      border-bottom: var(--line);
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 2.5px;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .page-header h1 {
+      font-size: clamp(30px, 4.5vw, 58px);
+      line-height: 1.05;
+      letter-spacing: -0.5px;
+      margin-bottom: 16px;
+    }
+
+    .page-header-sub {
+      font-size: 17px;
+      line-height: 1.65;
+      color: var(--muted);
+      font-weight: normal;
+      max-width: 640px;
+    }
+
+    .content {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 72px var(--pad);
+    }
+
+    .content-grid {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 56px;
+      border-bottom: var(--line);
+      padding-bottom: 56px;
+      margin-bottom: 56px;
+    }
+
+    .content-grid:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .content-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--muted);
+      padding-top: 6px;
+    }
+
+    .content-body h2 {
+      font-size: 28px;
+      line-height: 1.12;
+      margin-bottom: 20px;
+    }
+
+    .content-body h3 {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--muted);
+      margin-bottom: 8px;
+      margin-top: 24px;
+    }
+
+    .content-body p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--muted);
+      font-weight: normal;
+      margin-bottom: 16px;
+      max-width: 680px;
+    }
+
+    .content-body ul {
+      list-style: none;
+      margin-bottom: 16px;
+    }
+
+    .content-body ul li {
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--muted);
+      font-weight: normal;
+      padding: 6px 0;
+      border-bottom: var(--line);
+      max-width: 680px;
+    }
+
+    .content-body ul li::before {
+      content: "→ ";
+      color: var(--green);
+    }
+
+    .statement {
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--ink);
+      font-weight: 700;
+      margin-top: 16px;
+      margin-bottom: 0;
+      max-width: 680px;
+    }
+
+    .leitgedanke {
+      background: var(--ink);
+      color: var(--bg);
+    }
+
+    .leitgedanke-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 72px var(--pad);
+    }
+
+    .leitgedanke-inner .eyebrow { color: #aaa; margin-bottom: 24px; }
+
+    .leitgedanke-inner p {
+      font-size: 17px;
+      line-height: 1.7;
+      color: #bbb;
+      font-weight: normal;
+      max-width: 640px;
+      margin-bottom: 12px;
+    }
+
+    .leitgedanke-inner .schluss {
+      font-size: clamp(22px, 3vw, 36px);
+      line-height: 1.15;
+      color: var(--bg);
+      margin-top: 32px;
+    }
+
+    .footer-wrap { border-top: var(--line); }
+
+    footer {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 24px var(--pad);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: normal;
+    }
+
+    footer a:hover { color: var(--green); }
+
+    .footer-links { display: flex; gap: 24px; }
+
+    @media (max-width: 760px) {
+      .content-grid { grid-template-columns: 1fr; gap: 12px; }
+    }
+
+    @media (max-width: 620px) {
+      .nav-links { display: none; }
+      footer { flex-direction: column; gap: 12px; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="nav-wrap">
+    <nav>
+      <div class="nav-logo">
+        <span>Greenpeace</span><br>Regionalgruppe Ost
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Start</a></li>
+        <li><a href="donut.html">Donut-Projekt</a></li>
+        <li><a href="#">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main>
+
+    <section class="page-header">
+      <div class="eyebrow">Donut-Projekt · Ziel 04</div>
+      <h1>Vorbilder schaffen</h1>
+      <p class="page-header-sub">
+        Gesellschaftliche Veränderung entsteht nicht durch Theorie, sondern durch
+        funktionierende Praxis. Wenn Gemeinden zeigen, dass Klimaschutz, soziale
+        Sicherheit und Partizipation funktionieren, entsteht Vertrauen –
+        der Schlüssel für Transformation.
+      </p>
+    </section>
+
+    <div class="content">
+
+      <!-- Pilotregionen -->
+      <div class="content-grid">
+        <div class="content-label">Pilotregionen</div>
+        <div class="content-body">
+          <h2>Zwei Gemeinden als Reallabore</h2>
+          <p>Wir konzentrieren uns bewusst auf zwei ausgewählte Gemeinden – für konkrete Umsetzung statt abstrakter Forderungen.</p>
+          <ul>
+            <li>Reallabore für neue Ansätze</li>
+            <li>Demonstrationsräume für die Öffentlichkeit</li>
+            <li>Lernplattformen für andere Gemeinden</li>
+            <li>Messbare Fortschritte und übertragbare Modelle</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Glaubwürdigkeit -->
+      <div class="content-grid">
+        <div class="content-label">Glaubwürdigkeit</div>
+        <div class="content-body">
+          <h2>Was Vorbilder leisten müssen</h2>
+          <p>Ein Vorbild überzeugt nicht durch Ideale, sondern durch Ergebnisse.</p>
+          <ul>
+            <li>Klare Zieldefinitionen</li>
+            <li>Transparente Kennzahlen</li>
+            <li>Regelmässige Fortschrittsberichte</li>
+            <li>Unabhängige Evaluation</li>
+          </ul>
+          <p class="statement">Nur messbare Erfolge erzeugen Glaubwürdigkeit.</p>
+        </div>
+      </div>
+
+      <!-- Kommunikation -->
+      <div class="content-grid">
+        <div class="content-label">Kommunikation</div>
+        <div class="content-body">
+          <h2>Transformation sichtbar machen</h2>
+          <ul>
+            <li>Regelmässige Projektberichte</li>
+            <li>Visualisierung von Fortschritten</li>
+            <li>Bürgerveranstaltungen</li>
+            <li>Medienarbeit und Social-Media-Präsenz</li>
+            <li>Dokumentation von Erfolgsmodellen</li>
+          </ul>
+          <p class="statement">Nicht als Marketing – sondern als transparente Rechenschaft.</p>
+        </div>
+      </div>
+
+      <!-- Narrativ -->
+      <div class="content-grid">
+        <div class="content-label">Narrativ</div>
+        <div class="content-body">
+          <h2>Die richtige Geschichte erzählen</h2>
+          <p>Eine verantwortungsvolle Zukunft bedeutet:</p>
+          <ul>
+            <li>Moderne Infrastruktur</li>
+            <li>Stabile Energieversorgung</li>
+            <li>Attraktive Wohnräume</li>
+            <li>Starke lokale Wirtschaft</li>
+            <li>Demokratische Beteiligung</li>
+          </ul>
+          <p class="statement">Transformation ist kein Verzichtsprojekt. Sie ist ein Modernisierungsprojekt.</p>
+        </div>
+      </div>
+
+      <!-- Strategische Elemente -->
+      <div class="content-grid">
+        <div class="content-label">Strategie</div>
+        <div class="content-body">
+          <h2>Weitere strategische Elemente</h2>
+          <h3>Wirtschaft einbinden</h3>
+          <ul>
+            <li>Kooperation mit lokalen Unternehmen</li>
+            <li>Innovationsförderung und regionale Wertschöpfung</li>
+            <li>Ausbildungsprogramme im Bereich Nachhaltigkeit</li>
+          </ul>
+          <h3>Wissenschaftliche Begleitung</h3>
+          <ul>
+            <li>Kooperation mit Hochschulen</li>
+            <li>Datenbasierte Evaluation</li>
+            <li>Veröffentlichung von Studien</li>
+          </ul>
+          <h3>Netzwerkbildung</h3>
+          <ul>
+            <li>Austausch mit anderen Gemeinden</li>
+            <li>Teilnahme an nationalen und internationalen Initiativen</li>
+            <li>Aufbau eines Donut-Gemeinden-Netzwerks</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Skalierbarkeit -->
+      <div class="content-grid">
+        <div class="content-label">Skalierbarkeit</div>
+        <div class="content-body">
+          <h2>Von der Pilot- zur Vorbildgemeinde</h2>
+          <ul>
+            <li>Erprobte Massnahmen dokumentieren</li>
+            <li>Handlungsempfehlungen entwickeln</li>
+            <li>Finanzierungskonzepte offenlegen</li>
+            <li>Hindernisse transparent machen</li>
+          </ul>
+          <p class="statement">Ziel ist nicht Perfektion, sondern Lernfähigkeit.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <section class="leitgedanke">
+      <div class="leitgedanke-inner">
+        <div class="eyebrow">Leitgedanke</div>
+        <p>Eine nachhaltige Gemeinde ist keine Vision – sie ist eine Entscheidung.</p>
+        <p class="schluss">Wer vorangeht, gestaltet Zukunft.<br>Wer wartet, verwaltet Vergangenheit.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="footer-wrap">
+    <footer>
+      <span>© 2025 Greenpeace Regionalgruppe Ost</span>
+      <nav class="footer-links">
+        <a href="#">Kontakt</a>
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+      </nav>
+    </footer>
+  </div>
+
+</body>
+</html>

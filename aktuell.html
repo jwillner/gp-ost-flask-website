@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Woran wir aktuell arbeiten – Greenpeace Regionalgruppe Ost</title>
+  <style>
+    :root {
+      --bg:     #f5f5f3;
+      --ink:    #111;
+      --muted:  #555;
+      --green:  #00873d;
+      --line:   0.75px solid #111;
+      --max:    1200px;
+      --pad:    24px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Arial Rounded MT Bold", "Arial Rounded MT", Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* ── NAVIGATION ─────────────────────────────────── */
+
+    .nav-wrap { border-bottom: var(--line); }
+
+    nav {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 16px var(--pad);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav-logo {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      line-height: 1.3;
+    }
+
+    .nav-logo span { color: var(--green); }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 32px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+    }
+
+    .nav-links a:hover { color: var(--green); }
+
+    /* ── PAGE HEADER ─────────────────────────────────── */
+
+    .page-header {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 64px var(--pad) 72px;
+      border-bottom: var(--line);
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 2.5px;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .page-header h1 {
+      font-size: clamp(30px, 4.5vw, 58px);
+      line-height: 1.05;
+      letter-spacing: -0.5px;
+      margin-bottom: 16px;
+    }
+
+    .page-header-sub {
+      font-size: 17px;
+      line-height: 1.65;
+      color: var(--muted);
+      font-weight: normal;
+      max-width: 640px;
+    }
+
+    /* ── PROJEKTE ────────────────────────────────────── */
+
+    .projekte {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 72px var(--pad);
+    }
+
+    .projekte-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0;
+    }
+
+    .projekt {
+      border: 0.75px solid var(--ink);
+      padding: 32px;
+      margin: -0.375px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      transition: background 0.15s;
+    }
+
+    a.projekt:hover {
+      background: var(--ink);
+      color: var(--bg);
+    }
+
+    a.projekt:hover .projekt-status,
+    a.projekt:hover .projekt-meta,
+    a.projekt:hover .projekt-desc {
+      color: #aaa;
+    }
+
+    a.projekt:hover .status-dot {
+      background: #aaa;
+    }
+
+    .projekt-status {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--muted);
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .status-dot--aktiv    { background: var(--green); }
+    .status-dot--planung  { background: var(--ink); opacity: 0.3; }
+    .status-dot--pause    { background: #c8a000; }
+
+    .projekt h3 {
+      font-size: 20px;
+      line-height: 1.15;
+    }
+
+    .projekt-desc {
+      font-size: 14px;
+      line-height: 1.65;
+      color: var(--muted);
+      font-weight: normal;
+      flex: 1;
+    }
+
+    .projekt-meta {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: var(--muted);
+      margin-top: auto;
+      padding-top: 16px;
+      border-top: var(--line);
+    }
+
+    a.projekt:hover .projekt-meta {
+      border-top-color: #444;
+    }
+
+    /* ── FOOTER ─────────────────────────────────────── */
+
+    .footer-wrap { border-top: var(--line); }
+
+    footer {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 24px var(--pad);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: normal;
+    }
+
+    footer a:hover { color: var(--green); }
+
+    .footer-links { display: flex; gap: 24px; }
+
+    /* ── RESPONSIVE ─────────────────────────────────── */
+
+    @media (max-width: 900px) {
+      .projekte-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 620px) {
+      .nav-links { display: none; }
+      .projekte-grid { grid-template-columns: 1fr; }
+      footer { flex-direction: column; gap: 12px; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <div class="nav-wrap">
+    <nav>
+      <div class="nav-logo">
+        <span>Greenpeace</span><br>Regionalgruppe Ost
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Start</a></li>
+        <li><a href="donut.html">Donut-Projekt</a></li>
+        <li><a href="#">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main>
+
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+      <div class="eyebrow">Greenpeace Regionalgruppe Ost</div>
+      <h1>Woran wir aktuell<br>arbeiten</h1>
+      <p class="page-header-sub">
+        Unsere laufenden Projekte, Planungen und Aktionen –
+        transparent und nachvollziehbar.
+      </p>
+    </section>
+
+    <!-- PROJEKTE -->
+    <section class="projekte">
+      <div class="projekte-grid">
+
+        <article class="projekt">
+          <div class="projekt-status">
+            <span class="status-dot status-dot--aktiv"></span>
+            Aktiv
+          </div>
+          <h3>Donut-Gemeinde Pilotprojekt</h3>
+          <p class="projekt-desc">
+            Zwei Gemeinden in der Ostschweiz werden als Pilotregionen für
+            die Donut-Ökonomie begleitet. Aufbau des Donut-Rats,
+            Zieldefinition und erste Massnahmenpakete.
+          </p>
+          <div class="projekt-meta">Donut-Projekt · 2025</div>
+        </article>
+
+        <article class="projekt">
+          <div class="projekt-status">
+            <span class="status-dot status-dot--aktiv"></span>
+            Aktiv
+          </div>
+          <h3>Öffentlichkeitsarbeit Energiewende</h3>
+          <p class="projekt-desc">
+            Informationskampagne zur Energiewende in der Region –
+            Vorträge, Social Media und lokale Medienarbeit
+            zu Photovoltaik, Wärmepumpen und Mobilität.
+          </p>
+          <div class="projekt-meta">Energie &amp; Technik · 2025</div>
+        </article>
+
+        <article class="projekt">
+          <div class="projekt-status">
+            <span class="status-dot status-dot--planung"></span>
+            In Planung
+          </div>
+          <h3>Biodiversitätsprojekt Ostschweiz</h3>
+          <p class="projekt-desc">
+            Dokumentation und Sensibilisierung für den Rückgang
+            der Artenvielfalt in der Region. Kooperation mit
+            lokalen Naturschutzorganisationen.
+          </p>
+          <div class="projekt-meta">Natur &amp; Aktionen · 2025–2026</div>
+        </article>
+
+        <article class="projekt">
+          <div class="projekt-status">
+            <span class="status-dot status-dot--aktiv"></span>
+            Aktiv
+          </div>
+          <h3>Freiwilligenkoordination</h3>
+          <p class="projekt-desc">
+            Aufbau und Stärkung unseres Freiwilligennetzwerks –
+            Onboarding, Bildungsangebote und Empowerment
+            von neuen Aktivist:innen in der Region.
+          </p>
+          <div class="projekt-meta">Change Management · 2025</div>
+        </article>
+
+        <article class="projekt">
+          <div class="projekt-status">
+            <span class="status-dot status-dot--planung"></span>
+            In Planung
+          </div>
+          <h3>Renaturierung Schweizer Flüsse</h3>
+          <p class="projekt-desc">
+            Recherche und Advocacy für die Renaturierung von
+            Fliessgewässern in der Ostschweiz. Vernetzung mit
+            Fachstellen und politischen Akteur:innen.
+          </p>
+          <div class="projekt-meta">Umwelttechnik · 2026</div>
+        </article>
+
+        <article class="projekt">
+          <div class="projekt-status">
+            <span class="status-dot status-dot--planung"></span>
+            In Planung
+          </div>
+          <h3>[Neues Projekt]</h3>
+          <p class="projekt-desc">
+            Platzhalter für ein kommendes Projekt.
+            Inhalte folgen.
+          </p>
+          <div class="projekt-meta">Thema · Jahr</div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <div class="footer-wrap">
+    <footer>
+      <span>© 2025 Greenpeace Regionalgruppe Ost</span>
+      <nav class="footer-links">
+        <a href="#">Kontakt</a>
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+      </nav>
+    </footer>
+  </div>
+
+</body>
+</html>

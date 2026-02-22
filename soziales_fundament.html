@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Soziales Fundament sicherstellen – Greenpeace Regionalgruppe Ost</title>
+  <style>
+    :root {
+      --bg:     #f5f5f3;
+      --ink:    #111;
+      --muted:  #555;
+      --green:  #00873d;
+      --line:   0.75px solid #111;
+      --max:    1200px;
+      --pad:    24px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Arial Rounded MT Bold", "Arial Rounded MT", Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* ── NAVIGATION ─────────────────────────────────── */
+
+    .nav-wrap { border-bottom: var(--line); }
+
+    nav {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 16px var(--pad);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav-logo {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      line-height: 1.3;
+    }
+
+    .nav-logo span { color: var(--green); }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 32px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+    }
+
+    .nav-links a:hover { color: var(--green); }
+
+    /* ── PAGE HEADER ─────────────────────────────────── */
+
+    .page-header {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 64px var(--pad) 72px;
+      border-bottom: var(--line);
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 2.5px;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .page-header h1 {
+      font-size: clamp(30px, 4.5vw, 58px);
+      line-height: 1.05;
+      letter-spacing: -0.5px;
+      margin-bottom: 16px;
+    }
+
+    .page-header-sub {
+      font-size: 17px;
+      line-height: 1.65;
+      color: var(--muted);
+      font-weight: normal;
+      max-width: 640px;
+    }
+
+    /* ── INHALT ──────────────────────────────────────── */
+
+    .content {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 72px var(--pad);
+    }
+
+    .content-grid {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 56px;
+      border-bottom: var(--line);
+      padding-bottom: 56px;
+      margin-bottom: 56px;
+    }
+
+    .content-grid:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .content-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--muted);
+      padding-top: 6px;
+    }
+
+    .content-body h2 {
+      font-size: 28px;
+      line-height: 1.12;
+      margin-bottom: 20px;
+    }
+
+    .content-body h3 {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--muted);
+      margin-bottom: 8px;
+      margin-top: 24px;
+    }
+
+    .content-body p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--muted);
+      font-weight: normal;
+      margin-bottom: 16px;
+      max-width: 680px;
+    }
+
+    .content-body ul {
+      list-style: none;
+      margin-bottom: 16px;
+    }
+
+    .content-body ul li {
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--muted);
+      font-weight: normal;
+      padding: 6px 0;
+      border-bottom: var(--line);
+      max-width: 680px;
+    }
+
+    .content-body ul li::before {
+      content: "→ ";
+      color: var(--green);
+    }
+
+    .highlight {
+      font-size: clamp(22px, 3vw, 36px);
+      line-height: 1.15;
+      letter-spacing: -0.3px;
+      margin-bottom: 24px;
+    }
+
+    .statement {
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--ink);
+      font-weight: 700;
+      margin-top: 16px;
+      margin-bottom: 0;
+    }
+
+    /* ── LEITGEDANKE ─────────────────────────────────── */
+
+    .leitgedanke {
+      background: var(--ink);
+      color: var(--bg);
+    }
+
+    .leitgedanke-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 72px var(--pad);
+    }
+
+    .leitgedanke-inner .eyebrow { color: #aaa; margin-bottom: 24px; }
+
+    .leitgedanke-inner p {
+      font-size: 17px;
+      line-height: 1.7;
+      color: #bbb;
+      font-weight: normal;
+      max-width: 640px;
+      margin-bottom: 12px;
+    }
+
+    .leitgedanke-inner .schluss {
+      font-size: clamp(22px, 3vw, 36px);
+      line-height: 1.15;
+      color: var(--bg);
+      margin-top: 32px;
+    }
+
+    /* ── FOOTER ─────────────────────────────────────── */
+
+    .footer-wrap { border-top: var(--line); }
+
+    footer {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 24px var(--pad);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: normal;
+    }
+
+    footer a:hover { color: var(--green); }
+
+    .footer-links { display: flex; gap: 24px; }
+
+    /* ── RESPONSIVE ─────────────────────────────────── */
+
+    @media (max-width: 760px) {
+      .content-grid { grid-template-columns: 1fr; gap: 12px; }
+    }
+
+    @media (max-width: 620px) {
+      .nav-links { display: none; }
+      footer { flex-direction: column; gap: 12px; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <div class="nav-wrap">
+    <nav>
+      <div class="nav-logo">
+        <span>Greenpeace</span><br>Regionalgruppe Ost
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Start</a></li>
+        <li><a href="donut.html">Donut-Projekt</a></li>
+        <li><a href="#">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main>
+
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+      <div class="eyebrow">Donut-Projekt · Ziel 02</div>
+      <h1>Soziales Fundament<br>sicherstellen</h1>
+      <p class="page-header-sub">
+        Das soziale Fundament des Donuts ist die Grenze, unter die kein Mensch fallen darf.
+        Unsere Region stärkt soziale Sicherheit lokal – und übernimmt globale Mitverantwortung.
+      </p>
+    </section>
+
+    <!-- INHALT -->
+    <div class="content">
+
+      <!-- Die Realität -->
+      <div class="content-grid">
+        <div class="content-label">Die Realität</div>
+        <div class="content-body">
+          <p class="highlight">Globale Gerechtigkeit beginnt bei uns.</p>
+          <ul>
+            <li>Rund 700 Millionen Menschen in extremer Armut</li>
+            <li>Über 2 Milliarden Menschen ohne sicheren Zugang zu Trinkwasser</li>
+            <li>Etwa 800 Millionen Menschen mit chronischem Hunger</li>
+            <li>Mehr als 250 Millionen Kinder ohne ausreichenden Zugang zu Bildung</li>
+          </ul>
+          <p>Die Schweiz gehört zu den wohlhabendsten Volkswirtschaften der Welt. Unser Wohlstand ist Teil globaler Wirtschafts- und Lieferketten. Daraus entsteht Verantwortung.</p>
+        </div>
+      </div>
+
+      <!-- Wohnen -->
+      <div class="content-grid">
+        <div class="content-label">3.1 Wohnen</div>
+        <div class="content-body">
+          <h2>Bezahlbares Wohnen sichern</h2>
+          <ul>
+            <li>Ausbau gemeinnütziger Wohnbaugenossenschaften</li>
+            <li>Verpflichtende Sozialwohnungsquoten bei Neubauten</li>
+            <li>Aktive Bodenpolitik der Gemeinden</li>
+            <li>Begrenzung spekulativen Leerstands</li>
+          </ul>
+          <p class="statement">Wohnen ist kein Spekulationsobjekt, sondern ein Grundrecht.</p>
+        </div>
+      </div>
+
+      <!-- Bildung -->
+      <div class="content-grid">
+        <div class="content-label">3.2 Bildung</div>
+        <div class="content-body">
+          <h2>Bildung als Schlüssel zur Gerechtigkeit</h2>
+          <ul>
+            <li>Kostenlose Frühförderung</li>
+            <li>Sprachförderprogramme</li>
+            <li>Zugang zu digitaler Infrastruktur</li>
+            <li>Kooperationen mit Ausbildungsbetrieben</li>
+          </ul>
+          <p class="statement">Chancengleichheit beginnt im Kindergarten – nicht beim Studienabschluss.</p>
+        </div>
+      </div>
+
+      <!-- Gesundheit -->
+      <div class="content-grid">
+        <div class="content-label">3.3 Gesundheit</div>
+        <div class="content-body">
+          <h2>Gesundheitsversorgung für alle</h2>
+          <ul>
+            <li>Niederschwellige Gesundheitsangebote</li>
+            <li>Prävention statt Reparaturmedizin</li>
+            <li>Psychosoziale Beratungsangebote</li>
+            <li>Gemeindebasierte Gesundheitsprojekte</li>
+          </ul>
+          <p class="statement">Gesundheit darf keine Frage des Einkommens sein.</p>
+        </div>
+      </div>
+
+      <!-- Teilhabe -->
+      <div class="content-grid">
+        <div class="content-label">3.4 Teilhabe</div>
+        <div class="content-body">
+          <h2>Demokratische Teilhabe stärken</h2>
+          <ul>
+            <li>Bürger:innenräte</li>
+            <li>Transparente Entscheidungsprozesse</li>
+            <li>Einbindung migrantischer Communities</li>
+            <li>Jugendparlamente</li>
+          </ul>
+          <p class="statement">Demokratie muss erlebbar sein – nicht nur formell existieren.</p>
+        </div>
+      </div>
+
+      <!-- Globale Verantwortung -->
+      <div class="content-grid">
+        <div class="content-label">4. Global</div>
+        <div class="content-body">
+          <h2>Globale Verantwortung konkretisieren</h2>
+          <h3>Nachhaltige Finanzströme</h3>
+          <ul>
+            <li>Öffentliche Gelder nur nachhaltig investieren</li>
+            <li>Förderung von Impact-Investments</li>
+            <li>Beteiligung an Infrastrukturprojekten im globalen Süden</li>
+            <li>Transparente Pensionskassenanlagen</li>
+          </ul>
+          <h3>Technologie- und Wissenstransfer</h3>
+          <ul>
+            <li>Solar- und Energiekooperationen</li>
+            <li>Digitale Bildungsplattformen und Telemedizin</li>
+            <li>Städtepartnerschaften mit Klimafokus</li>
+          </ul>
+          <h3>Faire Handelsbeziehungen</h3>
+          <ul>
+            <li>Verbindliche Nachhaltigkeitskriterien bei öffentlicher Beschaffung</li>
+            <li>Fair-Trade-Standards und transparente Lieferketten</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Diaspora -->
+      <div class="content-grid">
+        <div class="content-label">5. Diaspora</div>
+        <div class="content-body">
+          <h2>Diaspora als Brücke</h2>
+          <p>In der Schweiz leben Menschen mit Wurzeln in allen Regionen der Welt. Statt Brain Drain braucht es Brain Circulation.</p>
+          <ul>
+            <li>Freiwillige Rückkehrprogramme mit Startkapital</li>
+            <li>Diaspora-Investitionsfonds</li>
+            <li>Mentoring-Programme</li>
+            <li>Digitale Kooperationsplattformen</li>
+          </ul>
+          <p class="statement">Ziel ist nicht Abwanderung, sondern Partnerschaft.</p>
+        </div>
+      </div>
+
+      <!-- Projektideen -->
+      <div class="content-grid">
+        <div class="content-label">6. Projektideen</div>
+        <div class="content-body">
+          <h2>Ideen für Gemeinden</h2>
+          <ul>
+            <li>1 % des Gemeindebudgets für internationale nachhaltige Partnerschaften</li>
+            <li>Donut-Partnerschaft mit einer Stadt im globalen Süden</li>
+            <li>Kommunaler Impact-Fonds</li>
+            <li>Fair-Trade-Gemeinde Plus</li>
+            <li>Soziale Mindeststandards bei allen öffentlichen Aufträgen</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- LEITGEDANKE -->
+    <section class="leitgedanke">
+      <div class="leitgedanke-inner">
+        <div class="eyebrow">Leitgedanke</div>
+        <p>Eine gerechte Welt entsteht nicht zufällig. Sie entsteht durch politische Entscheidungen.</p>
+        <p>Das soziale Fundament des Donuts ist kein moralischer Luxus – es ist die Voraussetzung für Stabilität, Frieden und eine nachhaltige Zukunft.</p>
+        <p class="schluss">Unser Wohlstand verpflichtet.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <div class="footer-wrap">
+    <footer>
+      <span>© 2025 Greenpeace Regionalgruppe Ost</span>
+      <nav class="footer-links">
+        <a href="#">Kontakt</a>
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+      </nav>
+    </footer>
+  </div>
+
+</body>
+</html>

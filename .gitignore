@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Node (falls vorhanden)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build-Outputs (falls vorhanden)
+dist/
+build/
+out/
+.cache/
+
+# Secrets
+.env
+.env.*
